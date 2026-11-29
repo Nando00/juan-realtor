@@ -1,4 +1,5 @@
 import { Icon } from "@/components/icons";
+import { LeadForm } from "@/components/lead-form";
 
 export function BusinessContactLinks() {
   return (
@@ -37,9 +38,11 @@ export function ContactDetails() {
         Let’s talk about <em>home.</em>
       </h2>
       <p className="dialog-intro">
-        Call or email us about your next move, or use the chat widget to get in
-        touch.
+        Tell us what you are planning. If you would rather talk right now, call
+        or email, or use the chat widget.
       </p>
+      <LeadForm />
+      <p className="contact-secondary-label">Or reach us directly</p>
       <BusinessContactLinks />
     </div>
   );
@@ -61,6 +64,8 @@ export function ContactBanner() {
             <h3>Get in touch.</h3>
             <span>LANZA REALTY GROUP</span>
           </div>
+          <LeadForm />
+          <p className="contact-secondary-label">Or reach us directly</p>
           <BusinessContactLinks />
         </div>
         <span className="banner-mark" aria-hidden="true">

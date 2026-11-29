@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/icons";
+import { LeadForm } from "@/components/lead-form";
 import { getAllPosts, getPostBySlug, formatPostDate } from "@/lib/blog";
 import { blogPostMetadata, postStructuredData } from "@/lib/blog-seo";
 
@@ -87,6 +88,10 @@ export default async function BlogPostPage({ params }: Props) {
               </p>
             )}
           </div>
+          <section className="article-lead" aria-labelledby="article-lead-title">
+            <h2 id="article-lead-title">Tell us about your move.</h2>
+            <LeadForm />
+          </section>
         </div>
         <aside className="blog-sidebar" aria-label="About Lanza Realty Group">
           <p className="eyebrow red">ROOTED IN HOUSTON</p>
@@ -109,9 +114,7 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </ul>
           )}
-          <a href="/#contact" className="button button-black">
-            Let’s talk about home <Icon name="arrow-up" size={16} />
-          </a>
+          <LeadForm heading="Send a note." compact />
         </aside>
       </div>
     </>

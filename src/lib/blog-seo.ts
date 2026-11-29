@@ -3,7 +3,7 @@ import type { BlogPost } from "./blog";
 import { getBlogPagePath } from "./blog-pagination";
 
 export const SITE_URL = "https://www.lanzacorporation.com";
-const SITE_NAME = "Lanza Realty Group";
+export const SITE_NAME = "Lanza Realty Group";
 
 export function blogIndexMetadata(page = 1): Metadata {
   const title = `The Lanza Journal${page > 1 ? ` — Page ${page}` : ""} | ${SITE_NAME}`;

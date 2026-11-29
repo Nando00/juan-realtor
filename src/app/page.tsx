@@ -234,11 +234,16 @@ export default function Home() {
                 <br className="mobile-break" /> <em>A way of life.</em>
               </h2>
             </div>
-            <p className="heading-description">
-              The coffee spot. The morning walk.
-              <br />
-              The feeling that you belong.
-            </p>
+            <div>
+              <p className="heading-description">
+                The coffee spot. The morning walk.
+                <br />
+                The feeling that you belong.
+              </p>
+              <a className="section-link neighborhood-guides-link" href="/areas">
+                Read the area guides <Icon name="arrow-up" size={16} />
+              </a>
+            </div>
           </div>
           <div className="neighborhood-grid">
             {neighborhoods.map((neighborhood) => (
@@ -340,6 +345,7 @@ export default function Home() {
       {contactOpen && (
         <Modal
           title="Let's talk about your next move"
+          className="contact-modal"
           onClose={() => setContactOpen(false)}
         >
           <ContactDetails />

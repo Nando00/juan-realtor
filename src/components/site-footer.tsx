@@ -22,7 +22,7 @@ export function SiteFooter() {
             <h3 className="footer-column-label">EXPLORE</h3>
             <a href="/#contact">Buy with us</a>
             <a href="/#contact">Sell with us</a>
-            <a href="/#neighborhoods">Neighborhoods</a>
+            <a href="/areas">Neighborhoods</a>
             <a href="/#about">About us</a>
             <a href="/blog">Blog</a>
           </nav>

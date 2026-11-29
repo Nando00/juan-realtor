@@ -1,8 +1,8 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
-import { Marked } from "marked";
 import { parse } from "yaml";
+import { isSafeUrl, renderMarkdown } from "./markdown";
 
 export type BlogPost = {
   slug: string;
@@ -20,51 +20,6 @@ export type BlogPost = {
 };
 
 const postsDirectory = path.join(process.cwd(), "content/blog");
-
-function escapeHtml(value: string) {
-  return value.replace(
-    /[&<>"']/g,
-    (character) =>
-      ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;",
-      })[character]!,
-  );
-}
-
-function safeUrl(value: string, image = false) {
-  if (/[\s\\\u0000-\u001f]/.test(value)) return false;
-  return (
-    /^\/(?!\/)/.test(value) ||
-    /^https?:\/\//i.test(value) ||
-    (!image && /^(#|mailto:|tel:)/i.test(value))
-  );
-}
-
-const markdown = new Marked({
-  gfm: true,
-  renderer: {
-    html() {
-      return "";
-    },
-    heading({ tokens, depth }) {
-      const level = Math.max(2, depth);
-      return `<h${level}>${this.parser.parseInline(tokens)}</h${level}>\n`;
-    },
-    link({ href, title, tokens }) {
-      const label = this.parser.parseInline(tokens);
-      if (!safeUrl(href)) return label;
-      return `<a href="${escapeHtml(href)}"${title ? ` title="${escapeHtml(title)}"` : ""}>${label}</a>`;
-    },
-    image({ href, text }) {
-      if (!safeUrl(href, true)) return escapeHtml(text);
-      return `<img src="${escapeHtml(href)}" alt="${escapeHtml(text)}" loading="lazy" />`;
-    },
-  },
-});
 
 export function parsePost(raw: string, source: string): BlogPost {
   const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
@@ -109,7 +64,7 @@ export function parsePost(raw: string, source: string): BlogPost {
   if (!content) throw new Error(`${source}: article body is empty.`);
   const coverImage = string("coverImage") || undefined;
   const coverImageAlt = string("coverImageAlt") || undefined;
-  if (coverImage && (!safeUrl(coverImage, true) || !coverImageAlt)) {
+  if (coverImage && (!isSafeUrl(coverImage, true) || !coverImageAlt)) {
     throw new Error(
       `${source}: coverImage needs a safe URL and descriptive coverImageAlt.`,
     );
@@ -139,7 +94,7 @@ export function parsePost(raw: string, source: string): BlogPost {
       1,
       Math.ceil(plain.trim().split(/\s+/).length / 220),
     ),
-    html: markdown.parse(content, { async: false }),
+    html: renderMarkdown(content),
   };
 }
 

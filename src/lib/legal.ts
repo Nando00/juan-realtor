@@ -15,7 +15,7 @@ export type LegalDocument = {
 export const legalContent: Record<LegalPageId, LegalDocument> = {
   privacy: {
     title: "Privacy Policy",
-    updated: "October 18, 2026",
+    updated: "November 29, 2026",
     intro:
       "Your next move should start with clarity. This policy describes how the Lanza Realty Group website collects, uses, and protects your information.",
     sections: [
@@ -29,20 +29,28 @@ export const legalContent: Record<LegalPageId, LegalDocument> = {
         heading: "How to contact us",
         paragraphs: [
           "Contact Lanza Realty Group at juan@lanzacorporation.com or (832) 379-0358 for business inquiries, messaging support, or privacy questions.",
-          "The LeadConnector chat widget is the only form on this website. The email and phone links open your email or calling application; using those links does not provide SMS marketing consent. This site does not provide user accounts or payment processing.",
+          "You can reach the team through the lead form on this website or through the LeadConnector chat widget. The email and phone links open your email or calling application. Using those links does not, by itself, provide consent to be contacted by text. This site does not provide user accounts or payment processing.",
+        ],
+      },
+      {
+        heading: "Website lead form",
+        paragraphs: [
+          "The lead form collects your name, email address, phone number, whether you are buying, selling, or both, your timeline, the page you submitted from, and your consent to be contacted. A hidden field is used to filter automated submissions. Leave that field blank.",
+          "When you submit the form, the site sends that information to the lead tools configured for Lanza Realty Group. Those tools can include Lofty, HighLevel (LeadConnector), and an email alert sent with Resend. A tool is skipped when it is not configured. The timeline is saved as a tag in Lofty when the lead is created, and in HighLevel through the contacts tag endpoint after the contact is saved. The form does not display errors returned by those services. If the message cannot be delivered, the form asks you to call or text (832) 379-0358.",
+          "Checking the consent box means you agree that Lanza Realty Group may contact you by phone, text message, or email at the number and address you provide about your inquiry, property updates, appointment reminders, and real estate offers. Message and data rates may apply. Message frequency varies. Reply STOP to opt out or HELP for help. Consent is not a condition of purchasing any property or service. The Privacy Policy and Terms & Conditions are linked beside the checkbox.",
         ],
       },
       {
         heading: "LeadConnector chat and SMS opt-in",
         paragraphs: [
-          "This site embeds a LeadConnector widget for Lanza Realty Group. Information you submit through the widget, such as your name, phone number, message, consent selections, and any additional fields shown in the widget, is processed by LeadConnector to handle your inquiry and requested communications. Review the consent wording displayed in the widget before submitting.",
+          "This site also embeds a LeadConnector widget for Lanza Realty Group, in addition to the website lead form. Information you submit through the widget, such as your name, phone number, message, consent selections, and any additional fields shown in the widget, is processed by LeadConnector to handle your inquiry and requested communications. Review the consent wording displayed in the widget before submitting.",
           "The widget loads resources from LeadConnector and may process technical information, such as your IP address and browser details, and use browser storage as part of its operation. The provider manages widget submissions and consent records.",
         ],
       },
       {
         heading: "Your choices and retention",
         paragraphs: [
-          "You can clear this site’s browser storage through your browser’s site-data settings. Clearing browser data does not delete messages or consent records held by LeadConnector.",
+          "You can clear this site’s browser storage through your browser’s site-data settings. Clearing browser data does not delete messages or consent records held by LeadConnector, Lofty, HighLevel, or the email service that delivers lead alerts.",
           "For questions about information submitted through the widget, email juan@lanzacorporation.com or call (832) 379-0358.",
           "For our SMS program, reply STOP to a message to withdraw consent or HELP for assistance. Withdrawing consent stops future marketing texts; a record of your consent and withdrawal may remain as needed to honor your choice and meet applicable recordkeeping obligations.",
         ],
@@ -57,7 +65,7 @@ export const legalContent: Record<LegalPageId, LegalDocument> = {
       {
         heading: "Tracking and sharing",
         paragraphs: [
-          "We do not sell, rent, or trade your personal information to third parties or affiliates. Embedded third-party services, including LeadConnector and Google Fonts, make technical requests necessary to provide their services.",
+          "We do not sell, rent, or trade your personal information to third parties or affiliates. Lead information you submit is shared with the service providers named in this policy so we can respond to you. Embedded third-party services, including LeadConnector and Google Fonts, make technical requests necessary to provide their services.",
         ],
       },
       {
@@ -70,7 +78,7 @@ export const legalContent: Record<LegalPageId, LegalDocument> = {
   },
   terms: {
     title: "Terms & Conditions",
-    updated: "October 18, 2026",
+    updated: "November 29, 2026",
     intro:
       "These terms explain the intended use and limitations of the Lanza Realty Group website (https://www.lanzacorporation.com). Please read them alongside our Privacy Policy.",
     sections: [
@@ -84,18 +92,18 @@ export const legalContent: Record<LegalPageId, LegalDocument> = {
         heading: "No representation or appointment",
         paragraphs: [
           "Browsing this website, contacting us, or requesting SMS updates does not automatically create an agency, brokerage, client, or fiduciary relationship. Any formal representation requires a separate written agreement and statutory disclosures.",
-          "The LeadConnector widget submits inquiry information to our team. Calling, emailing, or submitting a widget message does not itself reserve a property, guarantee an appointment time, or commit any party to a transaction.",
+          "The website lead form and the LeadConnector widget submit inquiry information to our team. Calling, emailing, or submitting a form or widget message does not itself reserve a property, guarantee an appointment time, create an agency relationship, or commit any party to a transaction.",
         ],
       },
       {
         heading: "SMS Messaging Terms of Service",
         paragraphs: [
-          "1. Program Description: By opting into Lanza Realty Group SMS services through our website chat widget, you consent to receive text messages regarding real estate inquiries, property updates, appointment reminders, and promotional offers from Lanza Realty Group.",
+          "1. Program Description: By opting into Lanza Realty Group SMS services through our website lead form or chat widget, you consent to receive text messages regarding real estate inquiries, property updates, appointment reminders, and promotional offers from Lanza Realty Group.",
           '2. Opt-Out Instructions: You can cancel the SMS service at any time. Just text "STOP" to the phone number. After you send the SMS message "STOP" to us, we will send you an SMS message to confirm that you have been unsubscribed. After this, you will no longer receive SMS messages from us. If you want to join again, just sign up as you did the first time and we will start sending SMS messages to you again.',
           "3. Help & Support: If you are experiencing issues with the messaging program you can reply with the keyword HELP for more assistance, or you can get help directly at juan@lanzacorporation.com or (832) 379-0358.",
           "4. Carrier Liability & Rates: Carriers are not liable for delayed or undelivered messages. As always, message and data rates may apply for any messages sent to you from us and to us from you. Message frequency varies. If you have any questions about your text plan or data plan, it is best to contact your wireless provider.",
           "5. Privacy Policy: If you have any questions regarding privacy, please read our Privacy Policy at https://www.lanzacorporation.com/privacy-policy.",
-          "Consent is not a condition of purchasing a property or service. Only enroll a number you own or are authorized to use. The LeadConnector chat widget is the only form on this website.",
+          "Consent is not a condition of purchasing a property or service. Only enroll a number you own or are authorized to use. The website lead form and the LeadConnector chat widget are how this site collects inquiries and messaging consent.",
         ],
       },
       {
@@ -113,7 +121,7 @@ export const legalContent: Record<LegalPageId, LegalDocument> = {
       {
         heading: "Content and third-party services",
         paragraphs: [
-          "The design, text, images, and materials on this site are protected by applicable intellectual property laws. Third-party services used on this site, including LeadConnector and Google Fonts, are subject to their own terms and privacy practices.",
+          "The design, text, images, and materials on this site are protected by applicable intellectual property laws. Third-party services used on this site, including LeadConnector, Lofty, Resend when email alerts are configured, and Google Fonts, are subject to their own terms and privacy practices.",
         ],
       },
       {

@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start --hostname 0.0.0.0",
     "typecheck": "tsc --noEmit",
-    "test:blog": "node --experimental-strip-types --test scripts/blog.test.mjs",
+    "test:blog": "node --experimental-strip-types --import ./scripts/test-register.mjs --test scripts/blog.test.mjs",
+    "test:areas": "node --experimental-strip-types --import ./scripts/test-register.mjs --test scripts/areas.test.mjs",
+    "test:lead": "node --experimental-strip-types --import ./scripts/test-register.mjs --test scripts/lead.test.mjs",
     "format": "prettier --write src next.config.ts tsconfig.json package.json README.md"
   },
   "dependencies": {

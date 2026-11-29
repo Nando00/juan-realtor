@@ -9,9 +9,11 @@ import { Modal } from "@/components/modal";
 export function SiteHeader({
   onContact,
   blog = false,
+  areas = false,
 }: {
   onContact?: () => void;
   blog?: boolean;
+  areas?: boolean;
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [contactOpen, setContactOpen] = useState(false);
@@ -44,7 +46,11 @@ export function SiteHeader({
           >
             <button onClick={openContact}>Buy with us</button>
             <button onClick={openContact}>Sell with us</button>
-            <a href="/#neighborhoods" onClick={() => setMenuOpen(false)}>
+            <a
+              href="/areas"
+              aria-current={areas ? "page" : undefined}
+              onClick={() => setMenuOpen(false)}
+            >
               Neighborhoods
             </a>
             <a href="/#about" onClick={() => setMenuOpen(false)}>
@@ -81,6 +87,7 @@ export function SiteHeader({
       {contactOpen && (
         <Modal
           title="Let's talk about your next move"
+          className="contact-modal"
           onClose={() => setContactOpen(false)}
         >
           <ContactDetails />
