@@ -4,8 +4,8 @@ description: "A plain Spring, Texas guide for buyers and sellers: communities, s
 area: "Spring, TX"
 slug: "spring-tx-realtor"
 date: "2026-11-29"
-coverImage: "/images/IMG_1193.JPEG"
-coverImageAlt: "Aerial view of a single-story house with a dark shingle roof and light walls, a gravel driveway, a wide green lawn, and trees along the edges of the lot"
+coverImage: "/images/covers/spring-tx-realtor.jpg"
+coverImageAlt: "Aerial view of a wooded Houston suburban neighborhood, with single-family houses, green lawns, and several backyard swimming pools around a cul-de-sac"
 nearby:
   - The Woodlands
   - Klein

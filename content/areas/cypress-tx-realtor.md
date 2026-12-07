@@ -4,8 +4,8 @@ description: "A plain guide to buying or selling in Cypress, Texas: master-plann
 area: "Cypress, TX"
 slug: "cypress-tx-realtor"
 date: "2026-12-07"
-coverImage: "/images/IMG_1186.JPEG"
-coverImageAlt: "Bright open kitchen and living area with white shaker cabinets, a large white island with an undermount sink, a stainless steel gas range, microwave, and dishwasher, a hexagon tile backsplash, three pendant lights, wood-look floors, and a row of tall windows looking out on green trees"
+coverImage: "/images/covers/cypress-tx-realtor.jpg"
+coverImageAlt: "A two-story suburban house with a brown garage door, a long concrete driveway, and a sloping green lawn"
 nearby:
   - Spring
   - Tomball

@@ -9,8 +9,8 @@ tags:
   - Home tours
   - Buying a home
   - Houston
-coverImage: "/images/IMG_1189.JPEG"
-coverImageAlt: "Bright open-plan living room with white sofas, wood floors, and a kitchen island"
+coverImage: "/images/covers/how-to-make-the-most-of-a-home-tour.jpg"
+coverImageAlt: "A couple standing with a real estate agent who is holding a clipboard, as they look around a home"
 ---
 
 Some homes make an impression the moment you walk in. The afternoon light, a welcoming kitchen, a room that feels just right. Enjoy that feeling. Then give yourself a little space to notice how the home might work on an ordinary day.

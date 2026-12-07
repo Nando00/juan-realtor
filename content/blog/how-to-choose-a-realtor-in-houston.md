@@ -10,8 +10,8 @@ tags:
   - Choosing an agent
   - Buying a home
   - Selling a home
-coverImage: "/images/IMG_1184.JPEG"
-coverImageAlt: "Single-story home with cream board-and-batten siding, brick trim, a three-car garage, and a green front lawn under a blue sky"
+coverImage: "/images/covers/how-to-choose-a-realtor-in-houston.jpg"
+coverImageAlt: "A real estate agent holding keys and a clipboard, standing with a client in a gray-walled room"
 ---
 
 Choosing an agent can feel strangely high-stakes. You are about to hand someone the keys to one of the biggest decisions of your life, often after a single phone call. It is worth slowing down for that part.

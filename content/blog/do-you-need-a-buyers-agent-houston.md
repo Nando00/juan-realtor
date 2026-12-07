@@ -10,8 +10,8 @@ tags:
   - Buying a home
   - Buyer agreements
   - Commissions
-coverImage: "/images/IMG_1187.JPEG"
-coverImageAlt: "Aerial view of a single-story stone and brick home with three dormer windows, a covered front porch, a two-door garage, and a curved concrete driveway on a wide green lawn surrounded by tall pine trees"
+coverImage: "/images/covers/do-you-need-a-buyers-agent-houston.jpg"
+coverImageAlt: "A real estate agent in a red dress talking with a couple in a driveway in front of a beige house with a garage"
 ---
 
 If you have started looking at homes lately, you may have noticed something new. Before an agent will open the front door, they ask you to sign an agreement. That is often when the question really lands: do I need a buyer's agent in Houston, and what am I agreeing to?

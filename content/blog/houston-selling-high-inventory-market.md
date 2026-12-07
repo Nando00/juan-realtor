@@ -10,8 +10,8 @@ tags:
   - Selling a home
   - Pricing
   - Housing market
-coverImage: "/images/IMG_1194.JPEG"
-coverImageAlt: "White board-and-batten home with a dark shingle roof, a covered front porch, lit windows, and an American flag on a green lawn under a colorful sunset sky"
+coverImage: "/images/covers/houston-selling-high-inventory-market.jpg"
+coverImageAlt: "A row of traditional two-story houses with lit windows at dusk, including a brick home and a wood-sided home, on a landscaped suburban street"
 ---
 
 If you are thinking about selling your Houston home this winter, the headlines can feel loud. More homes are for sale. Fewer are selling than last year. Friends may tell you to wait until spring, or to drop your price now.

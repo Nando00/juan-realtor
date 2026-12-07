@@ -12,7 +12,7 @@ category: "Buying a home"
 author: "Lanza Realty Group"
 tags:
   - Houston
-coverImage: "/images/IMG_1189.JPEG"
+coverImage: "/images/covers/your-article-title.jpg"
 coverImageAlt: "Describe the actual photograph"
 ---
 ```

@@ -10,8 +10,8 @@ tags:
   - Buying a home
   - Historic districts
   - Home inspections
-coverImage: "/images/IMG_1195.JPEG"
-coverImageAlt: "Kitchen with white shaker cabinets, a large island with a wood base and white counter, four black spindle-back bar stools, two lantern pendant lights, a rough-hewn wood beam framing the room, a stainless range under a white hood, and a gray French-door refrigerator"
+coverImage: "/images/covers/buying-historic-home-houston-heights.jpg"
+coverImageAlt: "A gray craftsman bungalow with a white-railed front porch, an American flag, a brick walkway, and a neighboring two-story porch house under a blue sky"
 ---
 
 There is a moment that happens on almost every Heights tour. You step onto a deep front porch, the door opens to original pine floors and tall windows, and you can already picture your life there. That feeling is real, and it is a big part of why people love this neighborhood.

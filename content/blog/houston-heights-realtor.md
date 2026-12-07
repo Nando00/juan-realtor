@@ -10,8 +10,8 @@ tags:
   - Houston
   - Hiring an agent
   - Historic districts
-coverImage: "/images/IMG_1190.JPEG"
-coverImageAlt: "Single-story home with cream stucco walls, dark gray trim and garage doors, a dark shingle roof, landscape lighting, a curved concrete driveway, and a tree in the front lawn at dusk"
+coverImage: "/images/covers/houston-heights-realtor.jpg"
+coverImageAlt: "A two-story dark gray house with white trim, a covered front porch, and a small front yard on a tree-lined residential street"
 ---
 
 The Heights has a way of pulling people in. Maybe it was a walk down a tree-lined street past porches and bungalows, a Saturday on the hike-and-bike trail, or simply the feeling that this part of Houston has a rhythm of its own. Whatever brought you here, you are now looking for someone to help you buy or sell, and you want that person to actually know the neighborhood.

@@ -25,7 +25,7 @@ export type AreaPage = {
 
 const areasDirectory = path.join(process.cwd(), "content/areas");
 const COVER_IMAGE =
-  /^\/images\/IMG_11(?:8[4-9]|9[0-6])\.JPEG$/;
+  /^\/images\/(?:IMG_11(?:8[4-9]|9[0-6])\.JPEG|covers\/[a-z0-9]+(?:-[a-z0-9]+)*\.jpg)$/;
 
 function plainAnswer(markdown: string) {
   return markdown
@@ -108,7 +108,7 @@ export function parseArea(raw: string, source: string): AreaPage {
   const coverImageAlt = required("coverImageAlt");
   if (!COVER_IMAGE.test(coverImage) || !isSafeUrl(coverImage, true)) {
     throw new Error(
-      `${source}: coverImage must be one of /images/IMG_1184.JPEG through /images/IMG_1196.JPEG.`,
+      `${source}: coverImage must be /images/covers/<slug>.jpg or one of /images/IMG_1184.JPEG through /images/IMG_1196.JPEG.`,
     );
   }
   if (!Array.isArray(fields.nearby)) {

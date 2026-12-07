@@ -10,8 +10,8 @@ tags:
   - Selling a home
   - Expired listing
   - Pricing
-coverImage: "/images/IMG_1185.JPEG"
-coverImageAlt: "Empty open-plan living area with light wood-look floors, a ceiling fan, white kitchen cabinets, and a long white kitchen island under pendant lights"
+coverImage: "/images/covers/houston-listing-expired-what-to-do.jpg"
+coverImageAlt: "A man in a dress shirt and tie standing in a driveway beside a generic black-and-white For Sale sign, in front of a beige house with a two-car garage"
 ---
 
 A listing that expires without a sale can sting. You cleaned for every showing, kept the counters clear, and waited for the right offer. Then the end date came and went, and your phone started ringing with people who suddenly want to help.

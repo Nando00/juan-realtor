@@ -4,8 +4,8 @@ description: "A plain guide to buying or selling in The Woodlands, Texas: the vi
 area: "The Woodlands, TX"
 slug: "the-woodlands-tx-realtor"
 date: "2026-11-30"
-coverImage: "/images/IMG_1188.JPEG"
-coverImageAlt: "Aerial view of a wooded subdivision with gray-roofed houses set among tall pine trees, one backyard with a swimming pool, and a large teal arrow graphic pointing toward one of the houses"
+coverImage: "/images/covers/the-woodlands-tx-realtor.jpg"
+coverImageAlt: "A white two-story house with a gray roof and a front walk, set among tall pine trees"
 nearby:
   - Spring
   - Conroe

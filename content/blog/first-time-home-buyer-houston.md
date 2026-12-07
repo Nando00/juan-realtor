@@ -10,8 +10,8 @@ tags:
   - First-time buyers
   - Buying a home
   - Down payment assistance
-coverImage: "/images/IMG_1186.JPEG"
-coverImageAlt: "Empty open kitchen with white shaker cabinets, a white island with a sink and pendant lights, stainless steel appliances, wood-look floors, and a wall of windows looking out on green trees"
+coverImage: "/images/covers/first-time-home-buyer-houston.jpg"
+coverImageAlt: "A smiling couple lying on the floor among moving boxes, looking at a set of house keys"
 ---
 
 Buying your first home is exciting, and a little overwhelming. Most of what you find about being a first-time home buyer in Houston covers one piece of the path, not the whole thing.

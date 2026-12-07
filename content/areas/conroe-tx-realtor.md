@@ -4,8 +4,8 @@ description: "A plain guide to buying or selling in Conroe, Texas: neighborhoods
 area: "Conroe, TX"
 slug: "conroe-tx-realtor"
 date: "2026-12-02"
-coverImage: "/images/IMG_1184.JPEG"
-coverImageAlt: "Front view of a new single-story house with cream board-and-batten siding, a brick base, dark shutters, a three-car garage, a wide concrete driveway, and a green lawn with tall pine trees behind it under a blue sky"
+coverImage: "/images/covers/conroe-tx-realtor.jpg"
+coverImageAlt: "A white two-story farmhouse with a dark gray roof, a front porch, and a gravel driveway, surrounded by pine trees"
 nearby:
   - The Woodlands
   - Spring

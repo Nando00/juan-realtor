@@ -11,8 +11,8 @@ tags:
   - Memorial Villages
   - Neighborhoods
   - Schools
-coverImage: "/images/IMG_1193.JPEG"
-coverImageAlt: "Aerial view of a single-story white home with a dark gray hip roof and a covered front porch on a large, outlined green lot, with a long gravel driveway, a small shed, a backyard play set, and thick woods along the edges"
+coverImage: "/images/covers/houston-heights-vs-memorial.jpg"
+coverImageAlt: "A large stone-and-siding home at dusk, with interior lights on, a circular concrete driveway, and a landscaped island in the center"
 ---
 
 Some buyers come to us with a clear picture: a porch, a short walk to coffee, and a trail a few blocks away. Others picture a bigger lot, tall trees, and a school they feel good about. When both pictures matter, the search often narrows to two names: the Heights and Memorial.

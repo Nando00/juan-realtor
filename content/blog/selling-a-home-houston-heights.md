@@ -10,8 +10,8 @@ tags:
   - Selling a home
   - Pricing
   - Historic districts
-coverImage: "/images/IMG_1196.JPEG"
-coverImageAlt: "Living room with a vaulted ceiling and an exposed wood beam, a black ceiling fan, a fireplace with a wood mantel between built-in shelves, a brown sectional sofa, wood-look floors, and windows and a glass door looking out to a green backyard"
+coverImage: "/images/covers/selling-a-home-houston-heights.jpg"
+coverImageAlt: "A gray craftsman-style house with a white front porch, white columns, and a sidewalk, next to a similar house on a residential street"
 ---
 
 If you own a home in the Heights, you probably already know it is not an ordinary Houston house. It might be a 1920s bungalow you have restored board by board, a Victorian with a deep front porch, or newer construction on a lot that used to hold something else. That history is part of what buyers love. It is also part of what they will question.

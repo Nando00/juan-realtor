@@ -29,7 +29,7 @@ test("Spring guide has the required frontmatter, FAQs, and schema", async () => 
   assert.ok(area);
   assert.equal(area.area, "Spring, TX");
   assert.ok(area.description.length <= 160);
-  assert.match(area.coverImage, /^\/images\/IMG_11(?:8[4-9]|9[0-6])\.JPEG$/);
+  assert.equal(area.coverImage, "/images/covers/spring-tx-realtor.jpg");
   assert.equal(area.faqs.length, 5);
   assert.match(area.html, /<h2>Why people move to Spring<\/h2>/);
   assert.equal(new Set(areas.map((item) => item.slug)).size, areas.length);

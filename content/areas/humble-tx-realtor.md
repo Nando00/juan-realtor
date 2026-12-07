@@ -4,8 +4,8 @@ description: "A plain guide to buying or selling in Humble, Texas: Atascocita an
 area: "Humble, TX"
 slug: "humble-tx-realtor"
 date: "2026-12-04"
-coverImage: "/images/IMG_1187.JPEG"
-coverImageAlt: "Aerial view of a single-story house with a stone and brick front, three dormer windows in a gray shingle roof, a covered front porch, a three-car garage with a curved concrete driveway, a wide green lawn, and tall pine trees with neighboring houses behind it"
+coverImage: "/images/covers/humble-tx-realtor.jpg"
+coverImageAlt: "A white two-story house with a gray roof, an attached garage, a young tree, and a green lawn, with woods in the background"
 nearby:
   - Atascocita
   - Kingwood

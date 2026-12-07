@@ -10,8 +10,8 @@ tags:
   - Montrose
   - Neighborhoods
   - Inner Loop
-coverImage: "/images/IMG_1192.JPEG"
-coverImageAlt: "Bright bathroom with warm beige stone-look walls and floors, a long wood double vanity with a white counter and black faucets under a backlit mirror, a black freestanding soaking tub by a window with palm trees outside, a glass-door shower, and small potted plants"
+coverImage: "/images/covers/houston-heights-vs-montrose.jpg"
+coverImageAlt: "A brightly painted mural covering a one-story teal commercial building in Houston, with a bus stop in the foreground and a clear blue sky"
 ---
 
 If you are moving to Houston, or moving inside the Loop for the first time, two names probably keep coming up: the Heights and Montrose. Friends recommend both, and most online comparisons pick a side or stop at a list of restaurants.

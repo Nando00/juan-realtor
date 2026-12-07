@@ -10,8 +10,8 @@ tags:
   - Selling a home
   - Closing costs
   - Disclosures
-coverImage: "/images/IMG_1191.JPEG"
-coverImageAlt: "Bright open kitchen with white cabinets, a long white marble-look island with three black pendant lights above it, a gas range, under-cabinet lighting, light wood-look floors, and a dining table with chairs in the room beyond"
+coverImage: "/images/covers/how-to-sell-a-house-in-houston.jpg"
+coverImageAlt: "A white house with a black front door, a covered front porch, planters, and black house numbers, photographed from the front steps"
 ---
 
 Selling a house can feel like a long list of decisions you only make once or twice in your life. When do you list? What will it actually cost? What do you have to tell buyers? And do you even need an agent, or should you take one of those cash offers that keep landing in your mailbox?

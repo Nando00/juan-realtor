@@ -11,8 +11,8 @@ tags:
   - Option period
   - Flood risk
   - Homestead exemption
-coverImage: "/images/IMG_1188.JPEG"
-coverImageAlt: "Aerial view of a wooded subdivision with single-story homes on large green lots, a teal arrow pointing to a gray-roofed home with a fenced backyard pool, and tall pine trees stretching to the horizon"
+coverImage: "/images/covers/how-to-buy-a-house-in-houston.jpg"
+coverImageAlt: "A real estate agent handing a set of keys to a smiling couple outside a house"
 ---
 
 If you are trying to figure out how to buy a house in Houston, most guides cover one piece of the path, not the whole thing. This one walks through every step in order, from your budget to your homestead exemption, with the Texas paperwork and Houston costs that tend to surprise people.
