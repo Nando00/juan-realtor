@@ -13,6 +13,7 @@
     "format": "prettier --write src next.config.ts tsconfig.json package.json README.md"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "marked": "^18.2.0",
     "next": "^16.0.0",
     "react": "^19.2.0",
