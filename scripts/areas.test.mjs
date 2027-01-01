@@ -48,6 +48,7 @@ test("Spring guide has the required frontmatter, FAQs, and schema", async () => 
   const json = JSON.stringify(data);
   assert.match(json, /RealEstateAgent/);
   assert.match(json, /LocalBusiness/);
+  assert.match(json, /"legalName":"Lanza Enterprises LLC"/);
   assert.match(json, /FAQPage/);
   assert.match(json, /areaServed/);
   assert.doesNotMatch(json, /streetAddress/);

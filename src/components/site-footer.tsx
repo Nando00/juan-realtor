@@ -1,6 +1,7 @@
 import { Brand } from "@/components/brand";
 import { BusinessContactLinks } from "@/components/contact";
 import { Icon } from "@/components/icons";
+import { LEGAL_NAME_LINE } from "@/lib/blog-seo";
 
 export function SiteFooter() {
   return (
@@ -28,7 +29,10 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Lanza Realty Group</span>
+          <div className="footer-copy">
+            <span>© {new Date().getFullYear()} Lanza Realty Group</span>
+            <span className="footer-legal-name">{LEGAL_NAME_LINE}</span>
+          </div>
           <div className="footer-legal">
             <a href="/privacy-policy">Privacy Policy</a>
             <a href="/terms-and-conditions">Terms & Conditions</a>

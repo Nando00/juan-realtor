@@ -1,3 +1,4 @@
+import { LEGAL_NAME_LINE } from "@/lib/blog-seo";
 import { legalContent, type LegalPageId } from "@/lib/legal";
 
 function LinkedText({ text }: { text: string }) {
@@ -52,6 +53,7 @@ export function LegalPage({ page }: { page: LegalPageId }) {
         <a href="/terms-and-conditions">Terms &amp; Conditions</a>
         <a href="mailto:juan@lanzacorporation.com">juan@lanzacorporation.com</a>
         <a href="tel:+18323790358">(832) 379-0358</a>
+        <span className="legal-page-entity">{LEGAL_NAME_LINE}</span>
       </footer>
     </main>
   );
