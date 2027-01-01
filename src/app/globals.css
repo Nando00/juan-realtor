@@ -895,6 +895,15 @@ h2 em {
   color: #a8ada1;
   font-size: 8px;
 }
+.footer-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.footer-legal-name {
+  color: #8f9488;
+  font-size: 8px;
+}
 .footer-legal {
   display: flex;
   gap: 24px;
@@ -2493,6 +2502,11 @@ a.contact-detail-row:hover .contact-detail-arrow {
   gap: 16px 28px;
   border-top: 1px solid #dedfd5;
   padding-top: 24px;
+  font-size: 12px;
+}
+.legal-page-entity {
+  flex-basis: 100%;
+  color: var(--muted);
   font-size: 12px;
 }
 

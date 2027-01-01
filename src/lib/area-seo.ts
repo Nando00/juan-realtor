@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { AreaPage } from "./areas";
-import { SITE_NAME, SITE_URL } from "./blog-seo";
+import { LEGAL_NAME, SITE_NAME, SITE_URL } from "./blog-seo";
 
 export function areaIndexMetadata(): Metadata {
   const title = `Neighborhoods | ${SITE_NAME}`;
@@ -60,6 +60,7 @@ export function areaStructuredData(area: AreaPage) {
     {
       "@type": ["RealEstateAgent", "LocalBusiness"],
       name: SITE_NAME,
+      legalName: LEGAL_NAME,
       url: SITE_URL,
       telephone: "+1-832-379-0358",
       email: "juan@lanzacorporation.com",
